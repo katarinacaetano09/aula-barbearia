@@ -4,6 +4,7 @@
       <Hero />
       <AboutSection />
       <ServicesSection />
+      <ContactSection />
     </div>
   </main>
 </template>
@@ -12,6 +13,7 @@
 import Hero from '~/components/Hero.vue'
 import AboutSection from '~/components/AboutSection.vue'
 import ServicesSection from '~/components/ServicesSection.vue'
+import ContactSection from '~/components/ContactSection.vue'
 </script>
 
 <style>
